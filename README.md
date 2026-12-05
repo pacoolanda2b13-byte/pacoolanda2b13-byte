@@ -1,23 +1,23 @@
 # Paco — Santolan Labs
 
-**AI Builder · Software development · Data & automation**
+**AI Builder · Business Process Automation · CRM Data Quality · Software Development**
 
 [Portfolio](https://github.com/pacoolanda2b13-byte/portfolio) · [Français](#français) · [English](#english) · [Santolan Labs](https://www.santolanlabs.fr/)
 
 ## Français
 
-Je suis un créateur de solutions numériques autodidacte. J'explore le développement logiciel assisté par IA, l'automatisation des processus métiers et la conception de produits utiles. Je travaille avec des outils comme Claude et Codex, en accordant une attention particulière à la documentation, aux tests et à la validation humaine.
+Créateur de solutions numériques autodidacte, je transforme des besoins métiers en projets concrets : automatisation des processus, fiabilisation des données CRM, développement web et orchestration d'agents IA. Je travaille avec des outils comme Claude et Codex, en accordant une attention particulière à la documentation, aux tests et à la validation humaine.
 
 ### Projets sélectionnés
 
 | Projet | Description | État |
 | --- | --- | --- |
-| [JARVIS](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/jarvis.md) | Environnement de travail IA multi-agents | Développement local |
-| [SEO Office](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/seo-office.md) | Première version d'un cockpit 3D de coordination | Prototype |
-| [CleanFlow](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/cleanflow.md) | Nettoyage et fiabilisation des données CRM (CSV et Excel) | Application en développement |
-| [SkyDive Pro](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/skydive-pro.md) | Pipeline de montage vidéo automatisé | Prototype, essais documentés |
-| [Projets web](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/web-projects.md) | Catalogue, tourisme, restauration et sites vitrines | Réalisations à différents stades |
-| [FishMap AI](https://github.com/pacoolanda2b13-byte/fishmap-ai) | Aide à la décision pour la pêche | Conception et schéma de données publics |
+| [JARVIS](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/jarvis.md) | Orchestration IA multi-agents et productivité augmentée | Développement local |
+| [SEO Office](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/seo-office.md) | Pilotage opérationnel SEO/GEO et coordination des workflows en 3D | Prototype |
+| [CleanFlow](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/cleanflow.md) | Data Quality CRM, automatisation et préparation des migrations (CSV/Excel) | Application en développement |
+| [SkyDive Pro](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/skydive-pro.md) | Automatisation de la postproduction vidéo et traitement multimédia IA | Prototype, essais documentés |
+| [Projets web](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/web-projects.md) | Digitalisation des PME, SEO technique, web full-stack et internationalisation | Réalisations à différents stades |
+| [FishMap AI](https://github.com/pacoolanda2b13-byte/fishmap-ai) | Intelligence géospatiale et aide à la décision | Conception et schéma de données publics |
 
 ### Technologies explorées dans mes projets
 
@@ -31,18 +31,18 @@ Je partage des retours d'expérience et des démonstrations lorsque les projets 
 
 ## English
 
-I am a self-taught digital product builder exploring AI-assisted software development, business process automation and practical digital solutions. I work with tools such as Claude and Codex, with a focus on documentation, testing and human review.
+I am a self-taught digital product builder turning business needs into concrete projects: process automation, CRM data quality, web development and AI agent orchestration. I work with tools such as Claude and Codex, with a focus on documentation, testing and human review.
 
 ### Selected projects
 
 | Project | Description | Status |
 | --- | --- | --- |
-| [JARVIS](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/jarvis.md) | Multi-agent AI workspace | Local development |
-| [SEO Office](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/seo-office.md) | Earlier 3D coordination workspace | Prototype |
-| [CleanFlow](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/cleanflow.md) | CRM data cleaning and quality improvement (CSV and Excel) | Application in development |
-| [SkyDive Pro](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/skydive-pro.md) | Automated video editing pipeline | Prototype with documented trials |
-| [Web projects](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/web-projects.md) | Catalogues, hospitality, restaurant and business websites | Various development stages |
-| [FishMap AI](https://github.com/pacoolanda2b13-byte/fishmap-ai) | Fishing decision support | Public design and database schema |
+| [JARVIS](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/jarvis.md) | Multi-agent AI orchestration and augmented productivity | Local development |
+| [SEO Office](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/seo-office.md) | SEO/GEO operations and 3D workflow coordination | Prototype |
+| [CleanFlow](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/cleanflow.md) | CRM data quality, automation and migration preparation (CSV/Excel) | Application in development |
+| [SkyDive Pro](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/skydive-pro.md) | AI video automation and media processing | Prototype with documented trials |
+| [Web projects](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/web-projects.md) | SME digitization, technical SEO, full-stack web and internationalization | Various development stages |
+| [FishMap AI](https://github.com/pacoolanda2b13-byte/fishmap-ai) | Geospatial intelligence and decision support | Public design and database schema |
 
 ### Technologies explored through my projects
 
