@@ -14,7 +14,7 @@ Je suis un créateur de solutions numériques autodidacte. J'explore le dévelop
 | --- | --- | --- |
 | [JARVIS](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/jarvis.md) | Environnement de travail IA multi-agents | Développement local |
 | [SEO Office](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/seo-office.md) | Première version d'un cockpit 3D de coordination | Prototype |
-| [CleanFlow](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/cleanflow.md) | Nettoyage et normalisation de fichiers CSV et Excel | Application en développement |
+| [CleanFlow](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/cleanflow.md) | Nettoyage et fiabilisation des données CRM (CSV et Excel) | Application en développement |
 | [SkyDive Pro](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/skydive-pro.md) | Pipeline de montage vidéo automatisé | Prototype, essais documentés |
 | [Projets web](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/web-projects.md) | Catalogue, tourisme, restauration et sites vitrines | Réalisations à différents stades |
 | [FishMap AI](https://github.com/pacoolanda2b13-byte/fishmap-ai) | Aide à la décision pour la pêche | Conception et schéma de données publics |
@@ -39,7 +39,7 @@ I am a self-taught digital product builder exploring AI-assisted software develo
 | --- | --- | --- |
 | [JARVIS](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/jarvis.md) | Multi-agent AI workspace | Local development |
 | [SEO Office](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/seo-office.md) | Earlier 3D coordination workspace | Prototype |
-| [CleanFlow](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/cleanflow.md) | CSV and Excel data cleaning | Application in development |
+| [CleanFlow](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/cleanflow.md) | CRM data cleaning and quality improvement (CSV and Excel) | Application in development |
 | [SkyDive Pro](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/skydive-pro.md) | Automated video editing pipeline | Prototype with documented trials |
 | [Web projects](https://github.com/pacoolanda2b13-byte/portfolio/blob/main/projects/web-projects.md) | Catalogues, hospitality, restaurant and business websites | Various development stages |
 | [FishMap AI](https://github.com/pacoolanda2b13-byte/fishmap-ai) | Fishing decision support | Public design and database schema |
